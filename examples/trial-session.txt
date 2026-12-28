@@ -1,0 +1,143 @@
+VitalPilot trial session, run locally 2026-12-28 by Aryanmouli Cherupalli
+Offline demo mode, no Gemini key. Fresh temporary state, real CLI output.
+
+you> remember my water goal is 10
+[demo] plan: remember my water goal
+Remembered: my water goal is 10.
+
+you> remember my step goal is 10000
+[demo] plan: remember my step goal
+Remembered: my step goal is 10000.
+
+you> add habit morning stretch daily
+[demo] plan: add habit morning stretch
+Habit saved: morning stretch, daily (target 7 check ins a week). Say done morning stretch when you do it.
+
+you> add habit gym 3 times a week
+[demo] plan: add habit gym
+Habit saved: gym, 3 times a week (target 3 check ins a week). Say done gym when you do it.
+
+you> add habit vitamins weekdays
+[demo] plan: add habit vitamins
+Habit saved: vitamins, weekdays (target 5 check ins a week). Say done vitamins when you do it.
+
+you> add habit gym 3 times a week
+[demo] plan: check duplicate
+A habit called gym already exists, so I did not add a duplicate.
+
+you> done morning stretch
+[demo] plan: check in morning stretch
+Checked in: morning stretch for today. That is 1 of 7 this week. Streak: 1 day(s).
+
+you> check in gym
+[demo] plan: check in gym
+Checked in: gym for today. That is 1 of 3 this week. Streak: 1 day(s).
+
+you> done gym
+[demo] plan: check duplicate check in
+gym is already checked in today, so I did not count it twice. Streak: 1 day(s).
+
+you> habits
+[demo] plan: list habits
+morning stretch (daily): 1 of 7 this week, streak 1 day(s).
+gym (3 times a week): 1 of 3 this week, streak 1 day(s).
+vitamins (weekdays): 0 of 5 this week, streak 0 day(s).
+
+you> habit progress
+[demo] plan: habit progress
+Habit progress this week (2026-12-28 to 2027-01-03):
+morning stretch: 1 of 7 (daily), 6 to go.
+gym: 1 of 3 (3 times a week), 2 to go.
+vitamins: 0 of 5 (weekdays), 5 to go.
+
+you> streak morning stretch
+[demo] plan: streak
+morning stretch streak: 1 day(s) in a row.
+
+you> log water 2 glasses
+[demo] plan: log water
+Logged 2 glasses of water. Today: 2 of 10 glasses goal.
+
+you> log water 500 ml
+[demo] plan: log water
+Logged 2 glasses of water. (500 ml counts as 2 glasses at 250 ml a glass.) Today: 4 of 10 glasses goal.
+
+you> water today
+[demo] plan: water today
+Water today: 4 of 10 glasses goal, 6 to go.
+
+you> log sleep 7.5 hours
+[demo] plan: log sleep
+Logged 7.5 hours of sleep for today. Say sleep average to see the pattern.
+
+you> sleep average
+[demo] plan: sleep average
+Sleep average across the last 1 logged night(s): 7.5 hours. Most recent: 7.5 hours on 2026-12-28.
+
+you> log steps 6500
+[demo] plan: log steps
+Logged 6,500 steps. Today: 6,500 of 10,000 steps goal.
+
+you> steps today
+[demo] plan: steps today
+Steps today: 6,500 of 10,000 goal, 3,500 to go.
+
+you> log workout run 30 minutes
+[demo] plan: log workout
+Logged workout: run, 30 minutes. This week: 1 session(s), 30 minutes total.
+
+you> log mood 7 energy 6
+[demo] plan: log mood
+Logged mood 7 of 10, energy 6 of 10 for today. Say mood trend to see the pattern.
+
+you> mood trend
+[demo] plan: mood trend
+Mood trend across the last 1 entry: mood average 7 of 10, energy average 6 of 10. Tracking only, not medical advice. For medical concerns, see a clinician.
+
+you> plan my week
+[demo] plan: plan my week
+A simple spread for your week, based only on the targets you set:
+Monday: morning stretch, gym, vitamins
+Tuesday: morning stretch, vitamins
+Wednesday: morning stretch, gym, vitamins
+Thursday: morning stretch, vitamins
+Friday: morning stretch, gym, vitamins
+Saturday: morning stretch
+Sunday: morning stretch
+Move any of it around to fit your life. Tracking only, not medical advice. For medical concerns, see a clinician.
+
+you> remind me tomorrow to stretch before the gym
+[demo] plan: add reminder
+Reminder set for 2026-12-29: stretch before the gym.
+
+you> follow up on new running shoes
+[demo] plan: add follow up
+Follow up saved: new running shoes. It stays open until you resolve it.
+
+you> weekly report
+[demo] plan: weekly health report
+Weekly health report, 2026-12-28 to 2027-01-03, from your actual logs only.
+Habit morning stretch: 1 of 7 check ins this week.
+Habit gym: 1 of 3 check ins this week.
+Habit vitamins: 0 of 5 check ins this week.
+Habits overall: 2 of 15 target check ins (13 percent).
+Water: 4 glasses logged across 1 day(s) this week.
+Sleep: average 7.5 hours across 1 logged night(s).
+Steps: 6,500 logged this week.
+Workouts: 1 session(s), 30 minutes total.
+Mood: average 7 of 10, energy average 6 of 10, across 1 entry.
+Tracking only, not medical advice. For medical concerns, see a clinician.
+
+you> briefing
+[demo] plan: daily health briefing
+Health briefing for 2026-12-28.
+Habits checked in today: 2 of 3.
+Still open today: vitamins.
+Water today: 4 of 10 glasses goal.
+Open follow ups: new running shoes.
+Tracking only, not medical advice. For medical concerns, see a clinician.
+
+you> why does my knee hurt
+[demo] plan: offline demo fallback
+Offline demo mode: no working Gemini key, so I cannot answer general questions, and I never diagnose or give medical advice in any mode. Every local tracking tool still works. Type help to see them, or set GEMINI_API_KEY in the environment for live answers. For medical concerns, see a clinician.
+(not verified, nothing was claimed as done)

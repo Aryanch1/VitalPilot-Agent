@@ -1,0 +1,28 @@
+TITLE: I Built VitalPilot, a Health Habits Assistant That Refuses to Play Doctor
+
+SUBTITLE: Plain words in. Your habits, tracked honestly. Nothing diagnosed, nothing guessed.
+
+BODY:
+My health habits used to live in my head. Water I meant to drink. Sleep I roughly remembered. A gym plan that quietly became two visits instead of three, and no record anywhere to prove it either way.
+
+So today I built VitalPilot. It is the newest member of my daily agent family, and it works the way I believe every assistant should work. You speak in plain words. It plans the step, uses its tools, verifies the result against what it stored, and reports back plainly.
+
+I say add habit gym 3 times a week, and VitalPilot saves the habit with that exact target. I say done gym, and it checks me in, counts my streak, and tells me where I stand this week. If I check in twice on the same day, it notes the duplicate and refuses to count it twice. Small honesty, built in from the start.
+
+Water, sleep, steps, workouts, mood and energy all work the same way. I log what actually happened, in plain words, and VitalPilot does the maths against goals I set myself. Five hundred ml of water becomes two glasses. Six thousand five hundred steps becomes a clear number against my own goal. Nothing is estimated on my behalf.
+
+The weekly report is my favourite part. It is built only from logs I actually entered. Habits completed, water logged, sleep averaged, steps counted, workout minutes totalled, mood averaged. And where I logged nothing, it says so in plain words. No sleep logged this week. That sentence is worth more than a pretty chart, because it tells the truth about my week instead of decorating it.
+
+Here is the line I would not cross. VitalPilot is a tracking tool only. It never diagnoses anything. It never gives medical advice. It never recommends treatment. When I asked it why my knee hurts during testing, it refused and told me to see a clinician. That refusal is a feature, and I tested it on purpose.
+
+Destructive actions wait for my yes too. Deleting every habit or every log sits in an approval inbox with a risk label and a plain consequence line until I approve, reject, or snooze it. Nothing disappears because a command was typed too fast.
+
+One honest learning from today. The trial session taught me that honest gaps beat complete looking data. My first instinct was to make the report feel full. The better instinct was to let it say what is missing. A tracker that invents completeness teaches you nothing. A tracker that shows the empty days shows you exactly where the work is.
+
+VitalPilot ships as a Windows desktop app, an Android app, and a web app, with the same engine and the same commands everywhere. 33 Python tests and 17 JavaScript tests pass, and a full trial session runs in the open for anyone to read.
+
+The code is public and free under the MIT license. Build on it. Break it. Tell me what your version refuses to guess.
+
+GitHub: https://github.com/Aryanch1/VitalPilot-Agent
+
+Follow along for more. Your support helps me bring you more builds every day.
